@@ -339,10 +339,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:aec5474020221a82531e503f7fcd1ee38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the theoretical time needed for one measurement.  <br /></td></tr>
 <tr class="memitem:a9e45a4be942db4f4480b7f0322586417" id="r_a9e45a4be942db4f4480b7f0322586417"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a9e45a4be942db4f4480b7f0322586417">CalcRamUsageInMB</a> (uint32_t nos, uint32_t nob)</td></tr>
 <tr class="memdesc:a9e45a4be942db4f4480b7f0322586417"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate needed RAM in MB for given nos and nob.  <br /></td></tr>
-<tr class="memitem:a72a4a5406e212b386ef75e3167d3e763" id="r_a72a4a5406e212b386ef75e3167d3e763"><td class="memItemLeft"><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a72a4a5406e212b386ef75e3167d3e763">CalcTrms</a> (uint32_t drvno, uint32_t firstSample, uint32_t lastSample, uint32_t TRMS_pixel, uint16_t CAMpos, double *mwf, double *trms)</td></tr>
-<tr class="memdesc:a72a4a5406e212b386ef75e3167d3e763"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate TRMS noise value of one pixel.  <br /></td></tr>
-<tr class="memitem:a7636b1f74550d192bce6206bbd22a0e1" id="r_a7636b1f74550d192bce6206bbd22a0e1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7636b1f74550d192bce6206bbd22a0e1">GetRmsVal</a> (uint32_t nos, uint16_t *TRMSVals, double *mwf, double *trms)</td></tr>
-<tr class="memdesc:a7636b1f74550d192bce6206bbd22a0e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate mean and rms.  <br /></td></tr>
+<tr class="memitem:a33897204fa064992db4220e42b2aeaf0" id="r_a33897204fa064992db4220e42b2aeaf0"><td class="memItemLeft"><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a33897204fa064992db4220e42b2aeaf0">CalcTrms</a> (uint32_t drvno, uint32_t firstSample, uint32_t lastSample, uint32_t block, uint32_t TRMS_pixel, uint16_t CAMpos, double *mwf, double *trms)</td></tr>
+<tr class="memdesc:a33897204fa064992db4220e42b2aeaf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate TRMS noise value of one pixel.  <br /></td></tr>
+<tr class="memitem:a4ea1bd2f64b9014059d71e0e5236b7ce" id="r_a4ea1bd2f64b9014059d71e0e5236b7ce"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4ea1bd2f64b9014059d71e0e5236b7ce">GetRmsVal</a> (uint32_t sampleCount, uint16_t *TRMSVals, double *mwf, double *trms)</td></tr>
+<tr class="memdesc:a4ea1bd2f64b9014059d71e0e5236b7ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate mean and rms.  <br /></td></tr>
+<tr class="memitem:abeeb32c1989c2b00d18bcf21c66ad14b" id="r_abeeb32c1989c2b00d18bcf21c66ad14b"><td class="memItemLeft"><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#abeeb32c1989c2b00d18bcf21c66ad14b">CalcTrmsOfAllPixels</a> (uint32_t drvno, uint32_t firstSample, uint32_t lastSample, uint32_t block, uint16_t camera, double *mwf, double *trms)</td></tr>
+<tr class="memdesc:abeeb32c1989c2b00d18bcf21c66ad14b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate mean and TRMS noise value of all pixels of one camera.  <br /></td></tr>
 <tr class="memitem:ac4dd1079ee4db4c5967675fbd04167f1" id="r_ac4dd1079ee4db4c5967675fbd04167f1"><td class="memItemLeft"><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac4dd1079ee4db4c5967675fbd04167f1">CheckFifoValid</a> (uint32_t drvno, bool *valid)</td></tr>
 <tr class="memdesc:ac4dd1079ee4db4c5967675fbd04167f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks content of FIFO.  <br /></td></tr>
 <tr class="memitem:a3b569d63bdfa39428ae7692c6ff4fa4d" id="r_a3b569d63bdfa39428ae7692c6ff4fa4d"><td class="memItemLeft"><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3b569d63bdfa39428ae7692c6ff4fa4d">CheckFifoOverflow</a> (uint32_t drvno, bool *overflow)</td></tr>
@@ -787,8 +789,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a72a4a5406e212b386ef75e3167d3e763" name="a72a4a5406e212b386ef75e3167d3e763"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72a4a5406e212b386ef75e3167d3e763">&#9670;&#160;</a></span>CalcTrms()</h2>
+<a id="a33897204fa064992db4220e42b2aeaf0" name="a33897204fa064992db4220e42b2aeaf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33897204fa064992db4220e42b2aeaf0">&#9670;&#160;</a></span>CalcTrms()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -807,6 +809,11 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>lastSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>block</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -832,15 +839,77 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Calculate TRMS noise value of one pixel. </p>
-<p>Calculates RMS of TRMS_pixel in the range of samples from firstSample to lastSample. Only calculates RMS from one block. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Calculates mean and RMS of TRMS_pixel in the range of samples from firstSample to lastSample, lastSample included. Only calculates RMS from one block. The noise is the sample standard deviation. When only one sample is used, the noise is 0. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>identifier of PCIe card, 0 ... <a class="el" href="struct_8h.html#a24b2f6d93c8807a6bd6c00c897eaeb59" title="MAXPCIECARDS">MAXPCIECARDS</a>, when there is only one PCIe board: always 0 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-2). Typical value: 10, to skip overexposed first samples </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate RMS. firstSample+1...(nos-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-1). Typical value: 10, to skip overexposed first samples </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate RMS (included). firstSample...(nos-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">block</td><td>block of which to calculate RMS. 0...(nob-1). </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">TRMS_pixel</td><td>pixel for calculating noise (0...(PIXEL-1)) </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">CAMpos</td><td>index for camcount (0...(CAMCNT-1)) </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">mwf</td><td>pointer for mean value </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">trms</td><td>pointer for noise </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da" title="es_status_codes">es_status_codes</a> </dd></dl>
+
+</div>
+</div>
+<a id="abeeb32c1989c2b00d18bcf21c66ad14b" name="abeeb32c1989c2b00d18bcf21c66ad14b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abeeb32c1989c2b00d18bcf21c66ad14b">&#9670;&#160;</a></span>CalcTrmsOfAllPixels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a> CalcTrmsOfAllPixels </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>drvno</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>firstSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>lastSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>block</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>camera</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculate mean and TRMS noise value of all pixels of one camera. </p>
+<p>Calculates mean and RMS of each pixel in the range of samples from firstSample to lastSample, lastSample included. Only calculates from one block. The samples are read one after another, which is much faster than calling CalcTrms for each pixel when the sample range is big. The noise is the sample standard deviation. When only one sample is used, the noise is 0. The mean of consecutive sample ranges can also be used to reduce the number of lines of a greyscale image. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>identifier of PCIe card, 0 ... <a class="el" href="struct_8h.html#a24b2f6d93c8807a6bd6c00c897eaeb59" title="MAXPCIECARDS">MAXPCIECARDS</a>, when there is only one PCIe board: always 0 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>first sample to calculate. 0...(nos-1) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate (included). firstSample...(nos-1) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">block</td><td>block of which to calculate. 0...(nob-1) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">camera</td><td>camera position (0...(CAMCNT-1)) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf</td><td>Array for the mean value of each pixel. Make sure that the size of the array is &gt;= pixel. Can be NULL, when the mean values are not needed. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms</td><td>Array for the noise value of each pixel. Make sure that the size of the array is &gt;= pixel. Can be NULL, when the noise values are not needed. </td></tr>
   </table>
   </dd>
 </dl>
@@ -2850,8 +2919,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a7636b1f74550d192bce6206bbd22a0e1" name="a7636b1f74550d192bce6206bbd22a0e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7636b1f74550d192bce6206bbd22a0e1">&#9670;&#160;</a></span>GetRmsVal()</h2>
+<a id="a4ea1bd2f64b9014059d71e0e5236b7ce" name="a4ea1bd2f64b9014059d71e0e5236b7ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ea1bd2f64b9014059d71e0e5236b7ce">&#9670;&#160;</a></span>GetRmsVal()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2859,7 +2928,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void GetRmsVal </td>
           <td>(</td>
-          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nos</em></span>, </td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>sampleCount</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2882,10 +2951,10 @@ Functions</h2></td></tr>
 <p>Calculate mean and rms. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">nos</td><td>Sample size of this calculation </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sampleCount</td><td>Sample size of this calculation </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">TRMSVals</td><td>Data array for this calculation </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">mwf</td><td>mean value </td></tr>
-    <tr><td class="paramdir">[out]</td><td class="paramname">trms</td><td>rms value </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms</td><td>rms value as sample standard deviation, 0 when sampleCount &lt; 2 </td></tr>
   </table>
   </dd>
 </dl>

@@ -379,10 +379,16 @@ Functions</h2></td></tr>
 <tr class="memdesc:adc148396027050c00fdde690a3eab1f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function returns the all special pixel information of a specific scan.  <br /></td></tr>
 <tr class="memitem:ad537695a309eb016b3d8b59528a7abb9" id="r_ad537695a309eb016b3d8b59528a7abb9"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#ad537695a309eb016b3d8b59528a7abb9">DLLFillUserBufferWithDummyData</a> ()</td></tr>
 <tr class="memdesc:ad537695a309eb016b3d8b59528a7abb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function inserts data to user buffer for developing purpose.  <br /></td></tr>
+<tr class="memitem:a3ef8fe2aa93f37f266ce6678bd53ee0e" id="r_a3ef8fe2aa93f37f266ce6678bd53ee0e"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3ef8fe2aa93f37f266ce6678bd53ee0e">DLLCalcTrmsOfBlock</a> (uint32_t drvno, uint32_t firstSample, uint32_t lastSample, uint32_t block, uint32_t TRMS_pixel, uint16_t CAMpos, double *mwf, double *trms)</td></tr>
+<tr class="memdesc:a3ef8fe2aa93f37f266ce6678bd53ee0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate TRMS noise value of one pixel.     <br /></td></tr>
+<tr class="memitem:a804c0db61feb15ef0ae6f5d159997a96" id="r_a804c0db61feb15ef0ae6f5d159997a96"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a804c0db61feb15ef0ae6f5d159997a96">DLLCalcTrmsOfBlock_multipleBoards</a> (uint32_t firstSample, uint32_t lastSample, uint32_t block, uint32_t TRMS_pixel, uint16_t CAMpos, double *mwf0, double *trms0, double *mwf1, double *trms1, double *mwf2, double *trms2, double *mwf3, double *trms3, double *mwf4, double *trms4)</td></tr>
+<tr class="memdesc:a804c0db61feb15ef0ae6f5d159997a96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate TRMS noise value of one pixel for all used boards.  <br /></td></tr>
+<tr class="memitem:a4baa4fa5f9ca2b14dcf60833530570ed" id="r_a4baa4fa5f9ca2b14dcf60833530570ed"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4baa4fa5f9ca2b14dcf60833530570ed">DLLCalcTrmsOfAllPixels</a> (uint32_t drvno, uint32_t firstSample, uint32_t lastSample, uint32_t block, uint16_t camera, double *mwf, double *trms)</td></tr>
+<tr class="memdesc:a4baa4fa5f9ca2b14dcf60833530570ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate mean and TRMS noise value of all pixels of one camera.     <br /></td></tr>
 <tr class="memitem:a1b707ab15c8d37c31d726efe34026165" id="r_a1b707ab15c8d37c31d726efe34026165"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1b707ab15c8d37c31d726efe34026165">DLLCalcTrms</a> (uint32_t drvno, uint32_t firstSample, uint32_t lastSample, uint32_t TRMS_pixel, uint16_t CAMpos, double *mwf, double *trms)</td></tr>
-<tr class="memdesc:a1b707ab15c8d37c31d726efe34026165"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate TRMS noise value of one pixel.     <br /></td></tr>
+<tr class="memdesc:a1b707ab15c8d37c31d726efe34026165"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. Use <a class="el" href="#a3ef8fe2aa93f37f266ce6678bd53ee0e" title="DLLCalcTrmsOfBlock">DLLCalcTrmsOfBlock</a> instead. This function will be removed in the next major release.  <br /></td></tr>
 <tr class="memitem:a6d724b0c17123bd09bcff3c316157ef9" id="r_a6d724b0c17123bd09bcff3c316157ef9"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6d724b0c17123bd09bcff3c316157ef9">DLLCalcTrms_multipleBoards</a> (uint32_t firstSample, uint32_t lastSample, uint32_t TRMS_pixel, uint16_t CAMpos, double *mwf0, double *trms0, double *mwf1, double *trms1, double *mwf2, double *trms2, double *mwf3, double *trms3, double *mwf4, double *trms4)</td></tr>
-<tr class="memdesc:a6d724b0c17123bd09bcff3c316157ef9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate TRMS noise value of one pixel for all used boards.  <br /></td></tr>
+<tr class="memdesc:a6d724b0c17123bd09bcff3c316157ef9"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. Use <a class="el" href="#a804c0db61feb15ef0ae6f5d159997a96" title="DLLCalcTrmsOfBlock_multipleBoards">DLLCalcTrmsOfBlock_multipleBoards</a> instead. This function will be removed in the next major release.  <br /></td></tr>
 <tr class="memitem:a926f3a778eacfd63e2fe0b927b5cc137" id="r_a926f3a778eacfd63e2fe0b927b5cc137"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#a926f3a778eacfd63e2fe0b927b5cc137">DLLErrMsgBoxOn</a> ()</td></tr>
 <tr class="memdesc:a926f3a778eacfd63e2fe0b927b5cc137"><td class="mdescLeft">&#160;</td><td class="mdescRight">Switch on error message boxes of our software. Default is On.     <br /></td></tr>
 <tr class="memitem:aa1ba0308244e750d851a2a3fe410c632" id="r_aa1ba0308244e750d851a2a3fe410c632"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#aa1ba0308244e750d851a2a3fe410c632">DLLErrMsgBoxOff</a> ()</td></tr>
@@ -392,17 +398,17 @@ Functions</h2></td></tr>
 <tr class="memitem:a3a7dcf2d678792a6895c6e6bf1824efa" id="r_a3a7dcf2d678792a6895c6e6bf1824efa"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3a7dcf2d678792a6895c6e6bf1824efa">DLLAbout</a> ()</td></tr>
 <tr class="memdesc:a3a7dcf2d678792a6895c6e6bf1824efa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Display information about registers and settings in pop up windows.     <br /></td></tr>
 <tr class="memitem:a2b40d728908f17d089a9b99cdfa476ce" id="r_a2b40d728908f17d089a9b99cdfa476ce"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#a2b40d728908f17d089a9b99cdfa476ce">DLLStart2dViewer</a> (uint32_t drvno, uint32_t block, uint16_t camera, uint16_t pixel, uint32_t nos)</td></tr>
-<tr class="memdesc:a2b40d728908f17d089a9b99cdfa476ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start 2d viewer.     <br /></td></tr>
+<tr class="memdesc:a2b40d728908f17d089a9b99cdfa476ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels.  <br /></td></tr>
 <tr class="memitem:a32f9b32b09a4846f96029186f45f766e" id="r_a32f9b32b09a4846f96029186f45f766e"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#a32f9b32b09a4846f96029186f45f766e">DLLShowNewBitmap</a> (uint32_t drvno, uint32_t block, uint16_t camera, uint16_t pixel, uint32_t nos)</td></tr>
-<tr class="memdesc:a32f9b32b09a4846f96029186f45f766e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the displayed bitmap.     <br /></td></tr>
+<tr class="memdesc:a32f9b32b09a4846f96029186f45f766e"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels.  <br /></td></tr>
 <tr class="memitem:ab3010e43041194d853897a3013f5bf74" id="r_ab3010e43041194d853897a3013f5bf74"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#ab3010e43041194d853897a3013f5bf74">DLLDeinit2dViewer</a> ()</td></tr>
-<tr class="memdesc:ab3010e43041194d853897a3013f5bf74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call when closing 2d viewer or at least before opening a new 2d viewer.     <br /></td></tr>
+<tr class="memdesc:ab3010e43041194d853897a3013f5bf74"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels.  <br /></td></tr>
 <tr class="memitem:ad5e064d16fba9e6f0d19c86f5913d86f" id="r_ad5e064d16fba9e6f0d19c86f5913d86f"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> void&#160;</td><td class="memItemRight"><a class="el" href="#ad5e064d16fba9e6f0d19c86f5913d86f">DLLSetGammaValue</a> (uint16_t white, uint16_t black)</td></tr>
-<tr class="memdesc:ad5e064d16fba9e6f0d19c86f5913d86f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set gamma value.        <br /></td></tr>
+<tr class="memdesc:ad5e064d16fba9e6f0d19c86f5913d86f"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels.  <br /></td></tr>
 <tr class="memitem:a7bf982f4e4d9c1972dc4998f355bfe0c" id="r_a7bf982f4e4d9c1972dc4998f355bfe0c"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#a7bf982f4e4d9c1972dc4998f355bfe0c">DLLGetGammaWhite</a> ()</td></tr>
-<tr class="memdesc:a7bf982f4e4d9c1972dc4998f355bfe0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">return gamma value white        <br /></td></tr>
+<tr class="memdesc:a7bf982f4e4d9c1972dc4998f355bfe0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels.  <br /></td></tr>
 <tr class="memitem:a01ec22454cbba97eb4056c4c5d071080" id="r_a01ec22454cbba97eb4056c4c5d071080"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#a01ec22454cbba97eb4056c4c5d071080">DLLGetGammaBlack</a> ()</td></tr>
-<tr class="memdesc:a01ec22454cbba97eb4056c4c5d071080"><td class="mdescLeft">&#160;</td><td class="mdescRight">return gamma value black        <br /></td></tr>
+<tr class="memdesc:a01ec22454cbba97eb4056c4c5d071080"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels.  <br /></td></tr>
 <tr class="memitem:a23948c110b34f31909ca473d9e3856f6" id="r_a23948c110b34f31909ca473d9e3856f6"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a23948c110b34f31909ca473d9e3856f6">DLLSaveMeasurementDataToFile</a> (const char *filename)</td></tr>
 <tr class="memdesc:a23948c110b34f31909ca473d9e3856f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the measurement data to a file.     <br /></td></tr>
 <tr class="memitem:adcb5298e49deb624fa14d0b39f2525e2" id="r_adcb5298e49deb624fa14d0b39f2525e2"><td class="memItemLeft"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a>&#160;</td><td class="memItemRight"><a class="el" href="#adcb5298e49deb624fa14d0b39f2525e2">DLLImportMeasurementDataFromFile</a> (const char *filename)</td></tr>
@@ -720,12 +726,12 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Calculate TRMS noise value of one pixel.    </p>
-<p>Calculates RMS of TRMS_pixel in the range of samples from firstSample to lastSample. Only calculates RMS from one block. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>DEPRECATED. Use <a class="el" href="#a3ef8fe2aa93f37f266ce6678bd53ee0e" title="DLLCalcTrmsOfBlock">DLLCalcTrmsOfBlock</a> instead. This function will be removed in the next major release. </p>
+<p>Calculates mean and RMS of TRMS_pixel in the range of samples from firstSample to lastSample, lastSample not included. Always uses block 0. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>identifier of PCIe card, 0 ... <a class="el" href="struct_8h.html#a24b2f6d93c8807a6bd6c00c897eaeb59" title="MAXPCIECARDS">MAXPCIECARDS</a>, when there is only one PCIe board: always 0 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-2). Typical value: 10, to skip overexposed first samples </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate RMS. firstSample+1...(nos-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-1). Typical value: 10, to skip overexposed first samples </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>sample after the last sample to calculate RMS (not included). firstSample+1...nos. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">TRMS_pixel</td><td>pixel for calculating noise (0...(PIXEL-1)) </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">CAMpos</td><td>index for camcount (0...(CAMCNT-1)) </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">mwf</td><td>pointer for mean value </td></tr>
@@ -733,7 +739,7 @@ Variables</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da" title="es_status_codes">es_status_codes</a>    </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da" title="es_status_codes">es_status_codes</a> </dd></dl>
 
 </div>
 </div>
@@ -816,11 +822,248 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Calculate TRMS noise value of one pixel for all used boards. </p>
-<p>Calculates RMS of TRMS_pixel in the range of samples from firstSample to lastSample. Only calculates RMS from one block. Boards set by settings parameter <a class="el" href="structmeasurement__settings.html#a51e928b5e7194d8011abed67c4bd4fdb" title="measurement_settings::board_sel">measurement_settings::board_sel</a> are used. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>DEPRECATED. Use <a class="el" href="#a804c0db61feb15ef0ae6f5d159997a96" title="DLLCalcTrmsOfBlock_multipleBoards">DLLCalcTrmsOfBlock_multipleBoards</a> instead. This function will be removed in the next major release. </p>
+<p>Calculates mean and RMS of TRMS_pixel in the range of samples from firstSample to lastSample, lastSample not included. Always uses block 0. Boards set by settings parameter <a class="el" href="structmeasurement__settings.html#a51e928b5e7194d8011abed67c4bd4fdb" title="measurement_settings::board_sel">measurement_settings::board_sel</a> are used. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-2). Typical value: 10, to skip overexposed first samples </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate RMS. firstSample+1...(nos-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-1). Typical value: 10, to skip overexposed first samples </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>sample after the last sample to calculate RMS (not included). firstSample+1...nos. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">TRMS_pixel</td><td>pixel for calculating noise (0...(PIXEL-1)) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">CAMpos</td><td>index for camcount (0...(CAMCNT-1)) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf0</td><td>pointer for mean value for board 0 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms0</td><td>pointer for noise for board 0 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf1</td><td>pointer for mean value for board 1 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms1</td><td>pointer for noise for board 1 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf2</td><td>pointer for mean value for board 2 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms2</td><td>pointer for noise for board 2 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf3</td><td>pointer for mean value for board 3 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms3</td><td>pointer for noise for board 3 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf4</td><td>pointer for mean value for board 4 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms4</td><td>pointer for noise for board 4 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da" title="es_status_codes">es_status_codes</a> </dd></dl>
+
+</div>
+</div>
+<a id="a4baa4fa5f9ca2b14dcf60833530570ed" name="a4baa4fa5f9ca2b14dcf60833530570ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4baa4fa5f9ca2b14dcf60833530570ed">&#9670;&#160;</a></span>DLLCalcTrmsOfAllPixels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a> DLLCalcTrmsOfAllPixels </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>drvno</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>firstSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>lastSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>block</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>camera</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculate mean and TRMS noise value of all pixels of one camera.    </p>
+<p>Calculates mean and RMS of each pixel in the range of samples from firstSample to lastSample, lastSample included. Only calculates from one block. The samples are read one after another, which is much faster than calling CalcTrms for each pixel when the sample range is big. The noise is the sample standard deviation. When only one sample is used, the noise is 0. The mean of consecutive sample ranges can also be used to reduce the number of lines of a greyscale image. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>identifier of PCIe card, 0 ... <a class="el" href="struct_8h.html#a24b2f6d93c8807a6bd6c00c897eaeb59" title="MAXPCIECARDS">MAXPCIECARDS</a>, when there is only one PCIe board: always 0 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>first sample to calculate. 0...(nos-1) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate (included). firstSample...(nos-1) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">block</td><td>block of which to calculate. 0...(nob-1) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">camera</td><td>camera position (0...(CAMCNT-1)) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf</td><td>Array for the mean value of each pixel. Make sure that the size of the array is &gt;= pixel. Can be NULL, when the mean values are not needed. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms</td><td>Array for the noise value of each pixel. Make sure that the size of the array is &gt;= pixel. Can be NULL, when the noise values are not needed. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da" title="es_status_codes">es_status_codes</a>    </dd></dl>
+
+</div>
+</div>
+<a id="a3ef8fe2aa93f37f266ce6678bd53ee0e" name="a3ef8fe2aa93f37f266ce6678bd53ee0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ef8fe2aa93f37f266ce6678bd53ee0e">&#9670;&#160;</a></span>DLLCalcTrmsOfBlock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a> DLLCalcTrmsOfBlock </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>drvno</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>firstSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>lastSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>block</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>TRMS_pixel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>CAMpos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculate TRMS noise value of one pixel.    </p>
+<p>Calculates mean and RMS of TRMS_pixel in the range of samples from firstSample to lastSample, lastSample included. Only calculates RMS from one block. The noise is the sample standard deviation. When only one sample is used, the noise is 0. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>identifier of PCIe card, 0 ... <a class="el" href="struct_8h.html#a24b2f6d93c8807a6bd6c00c897eaeb59" title="MAXPCIECARDS">MAXPCIECARDS</a>, when there is only one PCIe board: always 0 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-1). Typical value: 10, to skip overexposed first samples </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate RMS (included). firstSample...(nos-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">block</td><td>block of which to calculate RMS. 0...(nob-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">TRMS_pixel</td><td>pixel for calculating noise (0...(PIXEL-1)) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">CAMpos</td><td>index for camcount (0...(CAMCNT-1)) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mwf</td><td>pointer for mean value </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">trms</td><td>pointer for noise </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da" title="es_status_codes">es_status_codes</a>    </dd></dl>
+
+</div>
+</div>
+<a id="a804c0db61feb15ef0ae6f5d159997a96" name="a804c0db61feb15ef0ae6f5d159997a96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a804c0db61feb15ef0ae6f5d159997a96">&#9670;&#160;</a></span>DLLCalcTrmsOfBlock_multipleBoards()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_e_s_l_s_c_d_l_l_8h.html#aee7646fbb877d0d6cfcda7ff8cbf701d">DllAccess</a> <a class="el" href="es__status__codes_8h.html#a6b176d8ae4ea11170148a19befea14da">es_status_codes</a> DLLCalcTrmsOfBlock_multipleBoards </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>firstSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>lastSample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>block</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>TRMS_pixel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>CAMpos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf3</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms3</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>mwf4</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>trms4</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calculate TRMS noise value of one pixel for all used boards. </p>
+<p>Calculates mean and RMS of TRMS_pixel in the range of samples from firstSample to lastSample, lastSample included. Only calculates RMS from one block. Boards set by settings parameter <a class="el" href="structmeasurement__settings.html#a51e928b5e7194d8011abed67c4bd4fdb" title="measurement_settings::board_sel">measurement_settings::board_sel</a> are used. The noise is the sample standard deviation. When only one sample is used, the noise is 0. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">firstSample</td><td>start sample to calculate RMS. 0...(nos-1). Typical value: 10, to skip overexposed first samples </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lastSample</td><td>last sample to calculate RMS (included). firstSample...(nos-1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">block</td><td>block of which to calculate RMS. 0...(nob-1). </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">TRMS_pixel</td><td>pixel for calculating noise (0...(PIXEL-1)) </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">CAMpos</td><td>index for camcount (0...(CAMCNT-1)) </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">mwf0</td><td>pointer for mean value for board 0 </td></tr>
@@ -2206,7 +2449,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Call when closing 2d viewer or at least before opening a new 2d viewer.    </p>
+<p>DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels. </p>
 
 </div>
 </div>
@@ -3672,7 +3915,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>return gamma value black       </p>
+<p>DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels. </p>
 
 </div>
 </div>
@@ -3691,7 +3934,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>return gamma value white       </p>
+<p>DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels. </p>
 
 </div>
 </div>
@@ -6527,7 +6770,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Set gamma value.       </p>
+<p>DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">white</td><td>set value for maximum brightness. Default: 0xFFFF (16 bit), 0x3FFF (14 bit) </td></tr>
@@ -6872,7 +7115,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Update the displayed bitmap.    </p>
+<p>DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>board number </td></tr>
@@ -6920,7 +7163,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Start 2d viewer.    </p>
+<p>DEPRECATED. The greyscale viewer will be removed from ESLSCDLL in the next major release. Display the data in your own application instead, for example with DLLCopyOneBlockOfOneCamera or DLLCalcTrmsOfAllPixels. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">drvno</td><td>board number </td></tr>
